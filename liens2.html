@@ -1,3 +1,6 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>Page cible vc50</title></head>
-<body><h1>Page cible</h1><p>Si vous voyez cette page, le lien a bien abouti.</p></body></html>
+<html><head><meta charset="utf-8"><title>Page cible vc50</title>
+<style>body{font-family:sans-serif;margin:8px}#u{font-size:15px;background:#eee;padding:8px;word-break:break-all}</style>
+</head><body><h1>Page cible</h1><pre id="u">...</pre>
+<script>document.getElementById('u').textContent='href=' + location.href + '\npath=' + location.pathname + '\nsearch=' + location.search;</script>
+</body></html>
