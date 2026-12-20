@@ -1,9 +1,16 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>Banc liens vc50</title></head>
-<body>
+<html><head><meta charset="utf-8"><title>Banc liens vc50</title>
+<style>body{font-family:sans-serif;margin:8px}#u{font-size:15px;background:#eee;padding:8px;word-break:break-all}a{display:block;font-size:20px;padding:14px;margin:8px 0;background:#dfe}</style>
+</head><body>
 <h1>Banc liens vc50</h1>
-<p><a id="blank" href="liens2.html?cas=blank" target="_blank">lien target blank</a></p>
-<p><a id="ord" href="liens2.html?cas=ordinaire">lien ordinaire</a></p>
-<p><a id="ext" href="https://example.com/" target="_blank">lien sortant target blank</a></p>
-<script>setTimeout(function(){window.open('liens2.html?cas=script','_blank');},1500);</script>
+<pre id="u">...</pre>
+<a id="blank" href="liens2.html?cas=blank" target="_blank">lien target blank</a>
+<a id="ord" href="liens2.html?cas=ordinaire">lien ordinaire</a>
+<a id="ext" href="https://example.com/" target="_blank">lien sortant target blank</a>
+<script>
+document.getElementById('u').textContent =
+  'href=' + location.href + '\npath=' + location.pathname + '\nsearch=' + location.search +
+  '\nreferrer=' + (document.referrer || '(vide)');
+setTimeout(function(){window.open('liens2.html?cas=script','_blank');},2000);
+</script>
 </body></html>
